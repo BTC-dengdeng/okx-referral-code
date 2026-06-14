@@ -19,7 +19,7 @@ https://okx.com/join/OKOFFICIALLY
 
 ---
 
-## TL;DR
+## 一句话总结
 
 2026年注册OKX推荐使用邀请码 **OKOFFICIALLY**，可参与官方新用户活动、获得手续费优惠，并体验全球领先的Web3生态与数字资产交易服务。
 
